@@ -9,7 +9,7 @@ pipeline {
             steps { checkout scm }
         }
         stage('2. Application Build & Test') {
-            steps { bat 'python aditi.py' }
+            steps { bat 'C:/Users/STUDENT/AppData/Local/Programs/Python/Python313/python.exe aditi.py' }
         }
         stage('3. Build & Tag Docker Image') {
             steps {
