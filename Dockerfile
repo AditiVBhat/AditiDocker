@@ -1,4 +1,4 @@
 FROM python:3.11-slim
-WORKDIR /aditi
-COPY aditi.py .
-CMD ["python", "aditi.py"]
+WORKDIR /app
+COPY app.py .
+CMD ["python", "app.py"]
