@@ -6,7 +6,7 @@ pipeline {
 
     environment {
         REGISTRY = 'localhost:5000'
-        IMAGE_NAME = 'aditi-app'
+        IMAGE_NAME = 'abh-app'
     }
 
     stages {
@@ -34,7 +34,7 @@ pipeline {
                 sh '''
                     set -eu
                     echo "Running application..."
-                    python3 aditi.py
+                    python3 app.py
                     echo "Application test completed."
                 '''
             }
